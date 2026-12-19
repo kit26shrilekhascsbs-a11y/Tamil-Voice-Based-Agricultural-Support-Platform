@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uzhavar Kural - Farmer Support</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div><h1>🌾 Uzhavar Kural</h1><p>Voice-first Agricultural Support Platform</p></div>
+    <select id="language" aria-label="Select language">
+      <option value="ta-IN">தமிழ்</option><option value="en-IN">English</option>
+    </select>
+  </header>
+  <main>
+    <section class="hero">
+      <h2 id="welcomeTitle">வணக்கம் விவசாயி!</h2>
+      <p id="welcomeText">Ask your farming questions and connect with agricultural experts.</p>
+    </section>
+    <section class="panel">
+      <h2 id="problemTitle">Submit Your Crop Problem</h2>
+      <form id="problemForm">
+        <label for="farmerName">Farmer Name</label>
+        <input type="text" id="farmerName" placeholder="Enter your name" required>
+        <label for="crop">Crop Name</label>
+        <input type="text" id="crop" placeholder="Example: Paddy, Tomato, Cotton" required>
+        <label for="problem">Describe Your Problem</label>
+        <textarea id="problem" rows="5" placeholder="Describe your crop problem..." required></textarea>
+        <div class="button-group">
+          <button type="button" id="voiceButton">🎤 Speak Your Problem</button>
+          <button type="submit">Submit Problem</button>
+        </div>
+      </form>
+      <p id="message" class="message" aria-live="polite"></p>
+    </section>
+    <section class="panel">
+      <h2>🔊 Agricultural Guidance</h2>
+      <p id="guidance">Submit your crop problem to receive a basic acknowledgement.</p>
+      <button type="button" id="speakButton">Read Guidance Aloud</button>
+    </section>
+    <section class="panel">
+      <h2>👨‍🌾 Available Agricultural Experts</h2>
+      <div id="expertList">Loading experts...</div>
+    </section>
+    <section class="panel">
+      <h2>📌 Track Your Request</h2>
+      <label for="requestId">Enter Your Request ID</label>
+      <input type="text" id="requestId" placeholder="Example: UZK-123456">
+      <button type="button" id="trackButton">Track Request</button>
+      <div id="trackingResult" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer>
+    <p>Uzhavar Kural | Supporting Farmers Through Technology</p>
+    <p class="small">Prototype only. Expert details are sample data, not verified endorsements.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

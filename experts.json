@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Dr. Arul Kumar", "specialization": "Paddy cultivation", "crops": ["Paddy", "Rice"], "location": "Thanjavur", "experience": "10 years" },
+  { "id": 2, "name": "Ms. Priya Devi", "specialization": "Vegetable farming", "crops": ["Tomato", "Brinjal", "Chilli"], "location": "Coimbatore", "experience": "6 years" },
+  { "id": 3, "name": "Dr. Suresh", "specialization": "Cotton and pest management", "crops": ["Cotton"], "location": "Salem", "experience": "12 years" },
+  { "id": 4, "name": "Mr. Karthik", "specialization": "Banana cultivation", "crops": ["Banana"], "location": "Tiruchirappalli", "experience": "8 years" }
+]

@@ -1,0 +1,8 @@
+{
+  "name": "uzhavar-kural",
+  "version": "1.0.0",
+  "description": "Tamil voice-first agricultural support platform",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2" }
+}
